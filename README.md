@@ -41,8 +41,8 @@ Efficiency Analysis: A scatter plot with trend lines to identify "Green Heroes" 
 Operational Deep-Dive: 100% stacked bar charts comparing Scope 1 (Direct) vs. Scope 2 (Indirect) emissions.
 Data Quality Audit: Custom KPI cards and filters to track missing water and energy data.
 
-![Alt text](assets\NYC_Buildings_Emissions_Analysis_Dashboard_1.png)
-![Alt text](assets\NYC_Buildings_Emissions_Analysis_Dashboard_2.png)
+<img width="592" height="332" alt="NYC_Buildings_Emissions_Analysis_Dashboard_1" src="https://github.com/user-attachments/assets/142000ee-ca98-47ae-9dd3-3f359ac41150" />
+<img width="589" height="331" alt="NYC_Buildings_Emissions_Analysis_Dashboard_2" src="https://github.com/user-attachments/assets/61307c19-2ddb-4fbf-a2fc-40711e3b575c" />
 
 ## 📌 Data Insights & Findings ##
 After conducting a multi-stage analysis of the building emissions data, the following key insights were uncovered:
