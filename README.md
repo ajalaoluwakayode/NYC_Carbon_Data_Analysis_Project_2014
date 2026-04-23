@@ -5,7 +5,8 @@
 
 This project provides a comprehensive end-to-end analysis of New York City’s building energy efficiency and carbon footprint. Using a dataset of over 12,000 properties, I built a data pipeline to identify "carbon-intensive" outliers, analyze emission sources (Scope 1 vs. Scope 2), and audit data reporting quality across the five boroughs.
 
-![Alt text](assets\NYC_Buildings_Emissions_Analysis_Dashboard_1.png)
+![Alt text](<img width="592" height="332" alt="NYC_Buildings_Emissions_Analysis_Dashboard_1" src="https://github.com/user-attachments/assets/142000ee-ca98-47ae-9dd3-3f359ac41150" />
+)
 
 ## Key Insights: ##
 **Manhattan’s Impact**: Manhattan accounts for 94% (176M MTCO2e) of the total GHG emissions in the dataset.
